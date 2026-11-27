@@ -31,7 +31,7 @@
         }
 
         if (meta) {
-            meta.setAttribute('content', dark ? '#0b1020' : '#4f46e5');
+            meta.setAttribute('content', dark ? '#141020' : '#9a6fd0');
         }
     }
 

@@ -4,7 +4,7 @@
     <!-- Brand Logo -->
     <a href="/admin/dashboard" class="brand-link">
         <span class="brand-icon"><i class="fas fa-cash-register"></i></span>
-        <span class="brand-text">Kasir Pintar</span>
+        <span class="brand-text">Kasir Yuna</span>
     </a>
 
     <!-- Sidebar -->

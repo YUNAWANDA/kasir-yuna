@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kasir Pintar — Masuk</title>
+    <title>Kasir Yuna — Masuk</title>
 
     <script>
         (function () {
@@ -16,7 +16,7 @@
         })();
     </script>
 
-    <meta name="theme-color" content="#4f46e5" id="metaThemeColor">
+    <meta name="theme-color" content="#9a6fd0" id="metaThemeColor">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="/vendor/admin/plugins/fontawesome-free/css/all.min.css">
     <!-- Theme style -->
     <link rel="stylesheet" href="/vendor/admin/dist/css/adminlte.min.css">
-    <!-- Kasir Pintar theme (must load after AdminLTE) -->
+    <!-- Kasir Yuna theme (must load after AdminLTE) -->
     <link rel="stylesheet" href="/assets/css/theme.css">
 </head>
 
@@ -36,7 +36,7 @@
 
         <div class="kp-login-brand">
             <span class="kp-logo"><i class="fas fa-cash-register"></i></span>
-            <h1 class="kp-brand-name">Kasir Pintar</h1>
+            <h1 class="kp-brand-name">Kasir Yuna</h1>
             <p class="kp-brand-tag">Sistem Kasir &amp; Point of Sale</p>
         </div>
 
